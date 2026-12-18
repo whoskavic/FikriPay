@@ -14,6 +14,14 @@ Seluruh proses berjalan di browser:
 
 > ⚠️ **Aplikasi ini hanya simulasi akademik.** Tidak ada uang sungguhan, tidak terhubung ke bank, PLN, operator seluler, atau kampus mana pun. Nama, alamat, nomor pelanggan, NIM, nominal, nomor VA, kode QR, dan kode kasir semuanya **contoh fiktif**. Kode QR sengaja tidak memakai format QRIS asli sehingga tidak dapat dipindai untuk membayar.
 
+## Akses Aplikasi
+
+| | Link |
+|---|---|
+| 🌐 Live Website (Vercel) | https://fikripay.vercel.app/ |
+| 💻 GitHub Repository | https://github.com/whoskavic/FikriPay |
+| 🎬 Video Tutorial (YouTube) | https://youtu.be/l3I9Ju-CuDg |
+
 ## Identitas Mahasiswa
 
 | | |
@@ -41,7 +49,7 @@ Seluruh proses berjalan di browser:
 - Menu profil (kanan atas) → **Reset Data Demo** mengembalikan semua data ke kondisi awal.
 - Tanpa pilihan tema yang tersimpan, tema awal mengikuti pengaturan terang/gelap sistem operasi. Tombol bulan/matahari di header mengganti tema, dan pilihan tersebut disimpan.
 
-**Link demo:** belum di-deploy. Aplikasi dijalankan lokal dengan membuka `index.html`.
+**Link demo:** https://fikripay.vercel.app/ — aplikasi juga tetap dapat dijalankan lokal dengan membuka `index.html`.
 
 ## Teknologi
 
@@ -310,7 +318,7 @@ Ringkasan hasil pengujian otomatis (Chrome, `file://`) dan daftar yang belum diu
 
 Video tutorial (maksimal 5 menit) direkam dan diunggah ke YouTube oleh mahasiswa. Urutan demonstrasinya ada di [`docs/VIDEO_TUTORIAL_CHECKLIST.md`](docs/VIDEO_TUTORIAL_CHECKLIST.md).
 
-**Link YouTube:** _belum tersedia — tambahkan setelah video diunggah._
+**Link YouTube:** https://youtu.be/l3I9Ju-CuDg
 
 ---
 
