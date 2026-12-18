@@ -1,0 +1,50 @@
+{
+  "suite": "offline",
+  "ranAt": "2026-12-18T16:54:27.746Z",
+  "total": 8,
+  "pass": 8,
+  "fail": 0,
+  "notRun": 0,
+  "results": [
+    {
+      "status": "PASS",
+      "label": "Offline: aplikasi tetap tampil (saldo)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: kelas .icons-fallback aktif",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: 8 ikon layanan beranda memakai glyph pengganti",
+      "extra": "\"⚡\" \"💧\" \"📶\" \"🎫\" \"🎓\" \"📱\" \"📶\" \"🧾\""
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: font sistem dipakai (Plus Jakarta Sans tidak tersedia)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: QR dirender QRCode.js dari assets/vendor",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: pembayaran QRIS berhasil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: Unduh PDF memakai jsPDF lokal",
+      "extra": "Struk-FikriPay-FKP-20261218-0001.pdf"
+    },
+    {
+      "status": "PASS",
+      "label": "Offline: tidak ada error JavaScript",
+      "extra": ""
+    }
+  ]
+}

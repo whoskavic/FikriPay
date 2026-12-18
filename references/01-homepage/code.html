@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FikriPay — Semua Pembayaran, Satu Solusi</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-container": "#bc4800",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "surface-dim": "#cbdbf5",
+            "error": "#ba1a1a",
+            "warning": "#F59E0B",
+            "on-error": "#ffffff",
+            "danger": "#DC2626",
+            "inverse-on-surface": "#eaf1ff",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#d3e4fe",
+            "on-secondary-fixed-variant": "#40484f",
+            "tertiary": "#943700",
+            "on-error-container": "#93000a",
+            "on-tertiary-container": "#ffede6",
+            "surface-container-highest": "#d3e4fe",
+            "border": "#E2E8F0",
+            "secondary": "#585f67",
+            "surface-container-high": "#dce9ff",
+            "surface-container-lowest": "#ffffff",
+            "on-primary": "#ffffff",
+            "tertiary-fixed-dim": "#ffb596",
+            "on-tertiary-fixed": "#360f00",
+            "primary-fixed-dim": "#b4c5ff",
+            "surface": "#FFFFFF",
+            "tertiary-fixed": "#ffdbcd",
+            "on-primary-fixed-variant": "#003ea8",
+            "surface-bright": "#f8f9ff",
+            "inverse-surface": "#213145",
+            "on-secondary-container": "#5e656d",
+            "on-surface": "#0b1c30",
+            "on-tertiary": "#ffffff",
+            "text-primary": "#0F172A",
+            "on-background": "#0b1c30",
+            "primary-hover": "#1D4ED8",
+            "surface-container-low": "#eff4ff",
+            "secondary-fixed-dim": "#c0c7d0",
+            "outline": "#737686",
+            "primary-fixed": "#dbe1ff",
+            "secondary-container": "#dce3ec",
+            "on-primary-fixed": "#00174b",
+            "error-container": "#ffdad6",
+            "primary-container": "#2563eb",
+            "surface-tint": "#0053db",
+            "surface-container": "#e5eeff",
+            "primary": "#004ac6",
+            "on-secondary-fixed": "#151c23",
+            "outline-variant": "#c3c6d7",
+            "background": "#F8FAFC",
+            "on-surface-variant": "#434655",
+            "on-primary-container": "#eeefff",
+            "secondary-fixed": "#dce3ec",
+            "inverse-primary": "#b4c5ff",
+            "success": "#16A34A"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .card-shadow {
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+    }
+    .card-shadow-hover:hover {
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-background text-text-primary dark:bg-inverse-surface dark:text-inverse-on-surface antialiased min-h-screen flex flex-col">
+<!-- 1. HEADER AND NAVIGATION -->
+<header class="w-full bg-surface dark:bg-inverse-surface border-b border-border dark:border-outline-variant sticky top-0 z-40">
+<div class="max-w-[1200px] mx-auto px-margin h-[72px] flex items-center justify-between">
+<!-- Left: Brand Logo -->
+<a class="flex items-center gap-space-sm group" href="#">
+<div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold tracking-tight">FikriPay</span>
+</a>
+<!-- Center: Navigation Links -->
+<nav class="hidden md:flex items-center gap-space-xl h-full">
+<a class="h-full flex items-center border-b-2 border-primary-container dark:border-inverse-primary text-primary-container dark:text-inverse-primary font-label-lg text-label-lg transition-colors duration-200" href="#">Beranda</a>
+<a class="h-full flex items-center border-b-2 border-transparent text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary font-label-lg text-label-lg transition-colors duration-200" href="#">Bayar Tagihan</a>
+<a class="h-full flex items-center border-b-2 border-transparent text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary font-label-lg text-label-lg transition-colors duration-200" href="#">Biaya Kuliah</a>
+<a class="h-full flex items-center border-b-2 border-transparent text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary font-label-lg text-label-lg transition-colors duration-200" href="#">Pulsa &amp; Paket Data</a>
+<a class="h-full flex items-center border-b-2 border-transparent text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary font-label-lg text-label-lg transition-colors duration-200" href="#">Riwayat</a>
+</nav>
+<!-- Right: Theme Toggle & User Profile -->
+<div class="flex items-center gap-space-md">
+<button aria-label="Toggle dark mode" class="w-9 h-9 rounded-lg border border-border dark:border-outline-variant flex items-center justify-center text-on-surface-variant dark:text-inverse-on-surface hover:bg-surface-container-low dark:hover:bg-on-surface transition-colors duration-200" id="theme-toggle" type="button">
+<span class="material-symbols-outlined text-[20px]" id="theme-icon">dark_mode</span>
+</button>
+<button class="flex items-center gap-space-sm pl-space-sm pr-space-xs py-1 rounded-full hover:bg-surface-container-low dark:hover:bg-on-surface transition-colors duration-200" type="button">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center font-label-md text-label-md font-bold">
+            FP
+          </div>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface hidden sm:inline">Fikri</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant dark:text-inverse-on-surface">expand_more</span>
+</button>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-margin py-space-lg space-y-space-lg">
+<!-- 2. WELCOME AND BALANCE SECTION (Two-column, equal height) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Left Column (~35% width -> 4 cols): Royal Blue Digital Wallet Card -->
+<div class="lg:col-span-4 bg-primary-container text-on-primary rounded-xl p-space-lg relative overflow-hidden flex flex-col justify-between card-shadow min-h-[220px]">
+<!-- Subtle Decorative Geometric Pattern -->
+<div class="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-on-primary/10 pointer-events-none"></div>
+<div class="absolute right-8 -bottom-12 w-32 h-32 rounded-full bg-on-primary/5 pointer-events-none"></div>
+<div class="relative z-10">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<p class="font-body-md text-body-md text-on-primary-container">Selamat datang, Fikri!</p>
+<h2 class="font-title-md text-title-md text-on-primary mt-0.5">Saldo FikriPay</h2>
+</div>
+<div class="w-10 h-10 rounded-lg bg-on-primary/15 flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px] text-on-primary">account_balance_wallet</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm mt-space-md">
+<span class="font-display-lg text-display-lg text-on-primary tracking-tight" id="balance-amount">Rp 5.250.000</span>
+<button aria-label="Tampilkan atau sembunyikan saldo" class="p-1.5 rounded-lg hover:bg-on-primary/15 transition-colors duration-200 text-on-primary" id="toggle-balance" type="button">
+<span class="material-symbols-outlined text-[20px]" id="balance-eye-icon">visibility</span>
+</button>
+</div>
+</div>
+<div class="relative z-10 flex items-center justify-between pt-space-md mt-space-md border-t border-on-primary/15">
+<span class="font-body-sm text-body-sm text-on-primary-container">Saldo Simulasi</span>
+<span class="inline-flex items-center gap-1 font-label-md text-label-md text-on-primary bg-on-primary/15 px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+            Aktif
+          </span>
+</div>
+</div>
+<!-- Right Column (~65% width -> 8 cols): Promotional Carousel Banner -->
+<div class="lg:col-span-8 bg-surface-container-low dark:bg-inverse-surface rounded-xl border border-border dark:border-outline-variant p-space-lg relative overflow-hidden flex items-center justify-between card-shadow min-h-[220px]">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center w-full">
+<!-- Banner Text Content -->
+<div class="md:col-span-7 space-y-space-sm z-10">
+<span class="inline-block font-label-sm text-label-sm text-primary-container bg-surface px-2.5 py-1 rounded-full border border-border">Promo Spesial</span>
+<h1 class="font-headline-lg text-headline-lg text-text-primary dark:text-inverse-on-surface" id="carousel-title">Bayar Tagihan Lebih Praktis!</h1>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-inverse-on-surface max-w-md" id="carousel-desc">Nikmati kemudahan pembayaran dalam satu aplikasi.</p>
+<div class="pt-space-sm flex items-center gap-space-md">
+<button class="bg-primary-container hover:bg-primary-hover text-on-primary font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-colors duration-200 inline-flex items-center gap-space-sm" type="button">
+<span>Bayar Sekarang</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Banner 3D-Style Illustration -->
+<div class="md:col-span-5 flex justify-center items-center">
+<img class="w-48 h-40 object-contain rounded-lg" data-alt="A clean, modern 3D isometric illustration of a sleek smartphone displaying a digital wallet interface, surrounded by floating glossy Royal Blue coins and crisp white payment receipts. Set against a soft pastel blue background (#EFF4FF) with bright, high-key studio lighting, smooth matte and metallic textures, and a minimalist corporate fintech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD26oG9qD4hxcB0eLDFDE6ml9I8_n2hNi06W7xjf0HF7p5nHvDPD-bLi-KlVN8P1usYNk0-4Fbr1b5P6y102ImNCVuFI7wb1rd99jhHpXt-kkdAOLmSnchRtTss22SPrX4em9qRMEki-igkuQd1jYr8-ihJ_ixUc33XROQDLvhm30q1i8ep066K0ZGjYxSdphZ2RqW3UdBft2amVAi6dgcyqbQdRhHIljY2w8AKzog2"/>
+</div>
+</div>
+<!-- Carousel Controls: Arrows & Dots -->
+<button aria-label="Slide sebelumnya" class="hidden sm:flex absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-surface/90 border border-border items-center justify-center text-on-surface-variant hover:text-primary-container transition-colors" id="carousel-prev" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button aria-label="Slide berikutnya" class="hidden sm:flex absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-surface/90 border border-border items-center justify-center text-on-surface-variant hover:text-primary-container transition-colors" id="carousel-next" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+<div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-1.5">
+<button class="carousel-dot w-5 h-1.5 rounded-full bg-primary-container transition-all" data-index="0" type="button"></button>
+<button class="carousel-dot w-1.5 h-1.5 rounded-full bg-outline-variant transition-all" data-index="1" type="button"></button>
+<button class="carousel-dot w-1.5 h-1.5 rounded-full bg-outline-variant transition-all" data-index="2" type="button"></button>
+</div>
+</div>
+</section>
+<!-- 3. SERVICE CATEGORY SECTION -->
+<section class="space-y-space-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface">Layanan FikriPay</h2>
+</div>
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-border dark:border-outline-variant p-space-lg card-shadow">
+<div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-space-md">
+<!-- 1. Listrik PLN -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-warning/10 text-warning flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">bolt</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Listrik PLN</span>
+</button>
+<!-- 2. Air PDAM -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-primary-container/10 text-primary-container flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">water_drop</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Air PDAM</span>
+</button>
+<!-- 3. Internet -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">router</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Internet</span>
+</button>
+<!-- 4. Seminar -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-tertiary/10 text-tertiary flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">confirmation_number</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Seminar</span>
+</button>
+<!-- 5. Biaya Kuliah -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-primary-container/10 text-primary-container flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">school</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Biaya Kuliah</span>
+</button>
+<!-- 6. Pulsa -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-success/10 text-success flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">smartphone</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Pulsa</span>
+</button>
+<!-- 7. Paket Data -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">signal_cellular_alt</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Paket Data</span>
+</button>
+<!-- 8. Riwayat -->
+<button class="group flex flex-col items-center gap-space-sm p-space-sm rounded-xl hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+</div>
+<span class="font-label-md text-label-md text-text-primary dark:text-inverse-on-surface text-center">Riwayat</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 4. QUICK PAYMENT SECTION -->
+<section class="bg-surface dark:bg-inverse-surface rounded-xl border border-border dark:border-outline-variant p-space-lg card-shadow">
+<h2 class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-space-md">Pembayaran Cepat</h2>
+<!-- Horizontal Tabs -->
+<div class="flex items-center gap-space-lg border-b border-border dark:border-outline-variant overflow-x-auto" id="quick-pay-tabs">
+<button class="quick-tab pb-3 border-b-2 border-primary-container text-primary-container font-label-lg text-label-lg whitespace-nowrap transition-colors" data-tab="Pulsa" type="button">Pulsa</button>
+<button class="quick-tab pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary-hover font-label-lg text-label-lg whitespace-nowrap transition-colors" data-tab="Paket Data" type="button">Paket Data</button>
+<button class="quick-tab pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary-hover font-label-lg text-label-lg whitespace-nowrap transition-colors" data-tab="Listrik PLN" type="button">Listrik PLN</button>
+<button class="quick-tab pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary-hover font-label-lg text-label-lg whitespace-nowrap transition-colors" data-tab="Air PDAM" type="button">Air PDAM</button>
+<button class="quick-tab pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary-hover font-label-lg text-label-lg whitespace-nowrap transition-colors" data-tab="Internet" type="button">Internet</button>
+<button class="quick-tab pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-primary-hover font-label-lg text-label-lg whitespace-nowrap transition-colors" data-tab="Biaya Kuliah" type="button">Biaya Kuliah</button>
+</div>
+<!-- Horizontal Payment Form -->
+<form class="mt-space-lg grid grid-cols-1 md:grid-cols-12 gap-space-md items-end" onsubmit="event.preventDefault();">
+<div class="md:col-span-5 space-y-1.5">
+<label class="block font-label-md text-label-md text-text-primary dark:text-inverse-on-surface" for="phone-input" id="field1-label">Nomor Handphone</label>
+<div class="relative">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2">smartphone</span>
+<input class="w-full h-11 pl-10 pr-4 bg-surface dark:bg-inverse-surface border border-border dark:border-outline-variant rounded-lg font-body-md text-body-md text-text-primary dark:text-inverse-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="phone-input" placeholder="Masukkan nomor handphone" type="text"/>
+</div>
+</div>
+<div class="md:col-span-5 space-y-1.5">
+<label class="block font-label-md text-label-md text-text-primary dark:text-inverse-on-surface" for="nominal-select" id="field2-label">Nominal Pulsa</label>
+<div class="relative">
+<select class="w-full h-11 pl-4 pr-10 bg-surface dark:bg-inverse-surface border border-border dark:border-outline-variant rounded-lg font-body-md text-body-md text-text-primary dark:text-inverse-on-surface appearance-none focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="nominal-select">
+<option disabled="" selected="" value="">Pilih nominal</option>
+<option value="25000">Rp 25.000</option>
+<option value="50000">Rp 50.000</option>
+<option value="100000">Rp 100.000</option>
+<option value="200000">Rp 200.000</option>
+</select>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="md:col-span-2">
+<button class="w-full h-11 bg-primary-container hover:bg-primary-hover text-on-primary font-label-lg text-label-lg rounded-lg transition-colors duration-200 flex items-center justify-center" type="submit">
+            Beli Sekarang
+          </button>
+</div>
+</form>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface mt-space-sm">Provider akan terdeteksi secara otomatis.</p>
+</section>
+<!-- 5. TRANSACTION AND EXPENSE SECTION (Two-column 60% / 40%) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column (60% -> 7 cols): Transaksi Terakhir -->
+<div class="lg:col-span-7 bg-surface dark:bg-inverse-surface rounded-xl border border-border dark:border-outline-variant p-space-lg card-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface">Transaksi Terakhir</h2>
+<a class="font-label-lg text-label-lg text-primary-container hover:text-primary-hover transition-colors" href="#">Lihat Semua</a>
+</div>
+<div class="divide-y divide-border dark:divide-outline-variant">
+<!-- Row 1 -->
+<div class="py-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-warning/10 text-warning flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Listrik PLN</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">18 Des 2026 • Virtual Account</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Rp 245.000</p>
+<span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-sm text-label-sm">Berhasil</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="py-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-success/10 text-success flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">smartphone</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Pulsa Telkomsel</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">17 Des 2026 • QRIS</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Rp 50.000</p>
+<span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-sm text-label-sm">Berhasil</span>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="py-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Biaya Kuliah</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">16 Des 2026 • Virtual Account</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Rp 750.000</p>
+<span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-sm text-label-sm">Berhasil</span>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="py-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">router</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Internet IndiHome</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">15 Des 2026 • Teller</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Rp 350.000</p>
+<span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-sm text-label-sm">Berhasil</span>
+</div>
+</div>
+<!-- Row 5 -->
+<div class="pt-space-md flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">water_drop</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Air PDAM</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">14 Des 2026 • QRIS</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Rp 125.000</p>
+<span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-sm text-label-sm">Berhasil</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column (40% -> 5 cols): Pengeluaran Bulanan -->
+<div class="lg:col-span-5 bg-surface dark:bg-inverse-surface rounded-xl border border-border dark:border-outline-variant p-space-lg card-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface">Pengeluaran Bulanan</h2>
+<div class="relative">
+<select aria-label="Pilih bulan dan tahun" class="h-8 pl-3 pr-7 bg-surface-container-low dark:bg-on-surface border border-border dark:border-outline-variant rounded-lg font-label-md text-label-md text-text-primary dark:text-inverse-on-surface appearance-none focus:outline-none focus:ring-2 focus:ring-primary-container">
+<option>Des 2026</option>
+<option>Nov 2026</option>
+<option>Okt 2026</option>
+</select>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="mb-space-lg">
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Total pengeluaran</p>
+<p class="font-headline-lg text-headline-lg text-text-primary dark:text-inverse-on-surface mt-0.5">Rp 1.520.000</p>
+</div>
+<!-- Clean Royal Blue Bar Chart (Jul - Des) -->
+<div class="relative pt-4">
+<!-- Subtle Grid Lines -->
+<div class="absolute inset-x-0 top-4 bottom-7 flex flex-col justify-between pointer-events-none">
+<div class="border-b border-dashed border-border dark:border-outline-variant w-full"></div>
+<div class="border-b border-dashed border-border dark:border-outline-variant w-full"></div>
+<div class="border-b border-dashed border-border dark:border-outline-variant w-full"></div>
+<div class="border-b border-border dark:border-outline-variant w-full"></div>
+</div>
+<div class="relative z-10 h-44 flex items-end justify-between gap-space-sm pt-2">
+<!-- Jul -->
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end">
+<div class="w-full max-w-[32px] bg-primary-fixed hover:bg-primary-container/60 rounded-t-lg transition-colors" style="height: 45%;" title="Jul: Rp 850.000"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Jul</span>
+</div>
+<!-- Agu -->
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end">
+<div class="w-full max-w-[32px] bg-primary-fixed hover:bg-primary-container/60 rounded-t-lg transition-colors" style="height: 62%;" title="Agu: Rp 1.120.000"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Agu</span>
+</div>
+<!-- Sep -->
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end">
+<div class="w-full max-w-[32px] bg-primary-fixed hover:bg-primary-container/60 rounded-t-lg transition-colors" style="height: 50%;" title="Sep: Rp 940.000"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sep</span>
+</div>
+<!-- Okt -->
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end">
+<div class="w-full max-w-[32px] bg-primary-fixed hover:bg-primary-container/60 rounded-t-lg transition-colors" style="height: 75%;" title="Okt: Rp 1.350.000"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Okt</span>
+</div>
+<!-- Nov -->
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end">
+<div class="w-full max-w-[32px] bg-primary-fixed hover:bg-primary-container/60 rounded-t-lg transition-colors" style="height: 68%;" title="Nov: Rp 1.210.000"></div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Nov</span>
+</div>
+<!-- Des (Highlighted) -->
+<div class="flex-1 flex flex-col items-center gap-2 h-full justify-end">
+<div class="w-full max-w-[32px] bg-primary-container rounded-t-lg" style="height: 88%;" title="Des: Rp 1.520.000"></div>
+<span class="font-label-md text-label-md text-primary-container">Des</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 6. FOOTER -->
+<footer class="w-full bg-surface dark:bg-inverse-surface border-t border-border dark:border-outline-variant mt-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin py-space-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-space-sm">
+<div class="w-7 h-7 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]">account_balance_wallet</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold">FikriPay</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Semua Pembayaran, Satu Solusi.</p>
+</div>
+<div class="flex flex-col sm:items-end gap-1">
+<div class="flex items-center gap-space-md mb-1">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover transition-colors duration-200" href="#">Bantuan</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover transition-colors duration-200" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover transition-colors duration-200" href="#">Kebijakan Privasi</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">© 2026 FikriPay. All rights reserved.</p>
+<p class="font-label-sm text-label-sm text-outline dark:text-outline-variant">Aplikasi simulasi untuk keperluan akademik.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Balance visibility toggle
+    const toggleBalanceBtn = document.getElementById('toggle-balance');
+    const balanceAmount = document.getElementById('balance-amount');
+    const balanceEyeIcon = document.getElementById('balance-eye-icon');
+    let isBalanceVisible = true;
+
+    toggleBalanceBtn.addEventListener('click', () => {
+      isBalanceVisible = !isBalanceVisible;
+      balanceAmount.textContent = isBalanceVisible ? 'Rp 5.250.000' : 'Rp •••••••';
+      balanceEyeIcon.textContent = isBalanceVisible ? 'visibility' : 'visibility_off';
+    });
+
+    // Quick Payment Tabs
+    const quickTabs = document.querySelectorAll('.quick-tab');
+    const field1Label = document.getElementById('field1-label');
+    const phoneInput = document.getElementById('phone-input');
+    const field2Label = document.getElementById('field2-label');
+
+    const tabConfig = {
+      'Pulsa': { f1: 'Nomor Handphone', ph: 'Masukkan nomor handphone', f2: 'Nominal Pulsa' },
+      'Paket Data': { f1: 'Nomor Handphone', ph: 'Masukkan nomor handphone', f2: 'Pilih Paket Data' },
+      'Listrik PLN': { f1: 'ID Pelanggan / Nomor Meter', ph: 'Masukkan ID pelanggan PLN', f2: 'Nominal Token' },
+      'Air PDAM': { f1: 'Nomor Pelanggan PDAM', ph: 'Masukkan nomor pelanggan', f2: 'Wilayah PDAM' },
+      'Internet': { f1: 'ID Pelanggan Internet', ph: 'Masukkan ID pelanggan IndiHome', f2: 'Penyedia Layanan' },
+      'Biaya Kuliah': { f1: 'NIM / Nomor Tagihan', ph: 'Masukkan NIM mahasiswa', f2: 'Universitas' }
+    };
+
+    quickTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        quickTabs.forEach(t => {
+          t.classList.remove('border-primary-container', 'text-primary-container');
+          t.classList.add('border-transparent', 'text-on-surface-variant');
+        });
+        tab.classList.add('border-primary-container', 'text-primary-container');
+        tab.classList.remove('border-transparent', 'text-on-surface-variant');
+
+        const cfg = tabConfig[tab.dataset.tab];
+        if (cfg) {
+          field1Label.textContent = cfg.f1;
+          phoneInput.placeholder = cfg.ph;
+          field2Label.textContent = cfg.f2;
+        }
+      });
+    });
+
+    // Carousel interaction
+    const slides = [
+      { title: 'Bayar Tagihan Lebih Praktis!', desc: 'Nikmati kemudahan pembayaran dalam satu aplikasi.' },
+      { title: 'Bayar Biaya Kuliah Tanpa Antre', desc: 'Proses cepat dan langsung terverifikasi otomatis.' },
+      { title: 'Isi Pulsa & Paket Data Instan', desc: 'Dukungan seluruh operator seluler di Indonesia.' }
+    ];
+    let currentSlide = 0;
+    const titleEl = document.getElementById('carousel-title');
+    const descEl = document.getElementById('carousel-desc');
+    const dots = document.querySelectorAll('.carousel-dot');
+
+    function updateSlide(index) {
+      currentSlide = (index + slides.length) % slides.length;
+      titleEl.textContent = slides[currentSlide].title;
+      descEl.textContent = slides[currentSlide].desc;
+      dots.forEach((dot, idx) => {
+        if (idx === currentSlide) {
+          dot.classList.remove('w-1.5', 'bg-outline-variant');
+          dot.classList.add('w-5', 'bg-primary-container');
+        } else {
+          dot.classList.remove('w-5', 'bg-primary-container');
+          dot.classList.add('w-1.5', 'bg-outline-variant');
+        }
+      });
+    }
+
+    document.getElementById('carousel-prev').addEventListener('click', () => updateSlide(currentSlide - 1));
+    document.getElementById('carousel-next').addEventListener('click', () => updateSlide(currentSlide + 1));
+    dots.forEach(dot => dot.addEventListener('click', () => updateSlide(parseInt(dot.dataset.index))));
+
+    // Dark mode toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    themeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      themeIcon.textContent = document.documentElement.classList.contains('dark') ? 'light_mode' : 'dark_mode';
+    });
+  </script>
+</body></html>

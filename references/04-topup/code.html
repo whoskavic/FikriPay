@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pulsa &amp; Paket Data - FikriPay</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "text-primary": "#0F172A",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#d3e4fe",
+            "surface-container-high": "#dce9ff",
+            "primary-fixed": "#dbe1ff",
+            "on-secondary": "#ffffff",
+            "secondary-fixed": "#dce3ec",
+            "on-tertiary-container": "#ffede6",
+            "on-background": "#0b1c30",
+            "tertiary": "#943700",
+            "tertiary-fixed": "#ffdbcd",
+            "surface-dim": "#cbdbf5",
+            "on-primary-fixed-variant": "#003ea8",
+            "surface-bright": "#f8f9ff",
+            "secondary": "#585f67",
+            "on-secondary-fixed-variant": "#40484f",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#b4c5ff",
+            "outline": "#737686",
+            "primary-fixed-dim": "#b4c5ff",
+            "tertiary-fixed-dim": "#ffb596",
+            "danger": "#DC2626",
+            "on-primary-container": "#eeefff",
+            "inverse-on-surface": "#eaf1ff",
+            "warning": "#F59E0B",
+            "surface-container-low": "#eff4ff",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "secondary-container": "#dce3ec",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#360f00",
+            "tertiary-container": "#bc4800",
+            "surface-tint": "#0053db",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "surface-container": "#e5eeff",
+            "background": "#F8FAFC",
+            "on-surface-variant": "#434655",
+            "success": "#16A34A",
+            "on-secondary-container": "#5e656d",
+            "border": "#E2E8F0",
+            "surface": "#FFFFFF",
+            "primary-hover": "#1D4ED8",
+            "primary-container": "#2563eb",
+            "on-primary-fixed": "#00174b",
+            "secondary-fixed-dim": "#c0c7d0",
+            "outline-variant": "#c3c6d7",
+            "on-secondary-fixed": "#151c23",
+            "surface-variant": "#d3e4fe",
+            "inverse-surface": "#213145",
+            "on-tertiary": "#ffffff",
+            "on-surface": "#0b1c30",
+            "primary": "#004ac6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-xl": "2rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .card-shadow {
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+    }
+    .card-hover:hover {
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-background text-text-primary dark:bg-on-background dark:text-inverse-on-surface min-h-screen flex flex-col">
+<!-- 1. HEADER -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-border dark:border-outline-variant sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-margin h-16 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold tracking-tight flex items-center gap-space-sm" href="#">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-label-lg text-label-lg">FP</span>
+<span>FikriPay</span>
+</a>
+<!-- Center Navigation Links -->
+<nav class="hidden md:flex items-center gap-space-xl h-full">
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Bayar Tagihan</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Biaya Kuliah</a>
+<a class="border-b-2 border-primary-container dark:border-inverse-primary text-primary-container dark:text-inverse-primary pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pulsa &amp; Paket Data</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Riwayat</a>
+</nav>
+<!-- Right Actions -->
+<div class="flex items-center gap-space-md">
+<button aria-label="Toggle Dark Mode" class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant dark:text-inverse-on-surface hover:bg-surface-container-low dark:hover:bg-on-surface transition-colors duration-200" id="theme-toggle" type="button">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span>
+</button>
+<div class="h-6 w-px bg-border dark:bg-outline-variant"></div>
+<button class="flex items-center gap-space-sm py-1 px-2 rounded-lg hover:bg-surface-container-low dark:hover:bg-on-surface transition-colors duration-200" type="button">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center font-label-md text-label-md">
+            FP
+          </div>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface hidden sm:inline">Fikri</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant dark:text-inverse-on-surface">expand_more</span>
+</button>
+</div>
+</div>
+</header>
+<!-- MAIN CONTENT -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-margin py-space-xl">
+<!-- 2. PAGE INTRODUCTION -->
+<section class="mb-space-lg">
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface mb-space-sm">
+<a class="hover:text-primary-container transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-text-primary dark:text-inverse-on-surface font-label-md text-label-md">Pulsa &amp; Paket Data</span>
+</nav>
+<h1 class="font-headline-lg text-headline-lg text-text-primary dark:text-inverse-on-surface mb-space-xs">Pulsa &amp; Paket Data</h1>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-inverse-on-surface">Isi pulsa dan paket internet untuk semua operator.</p>
+</section>
+<!-- 3. MAIN LAYOUT (65% Left / 35% Right) -->
+<div class="flex flex-col lg:flex-row items-start gap-gutter">
+<!-- 4. LEFT COLUMN (65% width) -->
+<div class="w-full lg:w-[65%] space-y-space-lg">
+<div class="bg-surface dark:bg-inverse-surface border border-border dark:border-outline-variant rounded-xl p-space-lg card-shadow">
+<!-- Pilih Operator -->
+<div class="mb-space-lg">
+<h2 class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-space-md">Pilih Operator</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-md" id="operator-grid">
+<!-- 1. Telkomsel (Selected) -->
+<button class="operator-card relative flex items-center gap-space-sm p-space-md rounded-xl border-2 border-primary-container bg-surface-container-low dark:bg-on-surface text-left transition-all duration-200 card-hover" data-operator="Telkomsel" type="button">
+<div class="w-10 h-10 rounded-lg bg-danger/10 text-danger flex items-center justify-center shrink-0 font-headline-sm text-headline-sm">
+                  T
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface truncate">Telkomsel</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">0811 / 0812 / 0852</div>
+</div>
+<span class="operator-check absolute top-2.5 right-2.5 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 2. XL Axiata -->
+<button class="operator-card relative flex items-center gap-space-sm p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-operator="XL Axiata" type="button">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 text-primary-container flex items-center justify-center shrink-0 font-headline-sm text-headline-sm">
+                  XL
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface truncate">XL Axiata</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">0817 / 0818 / 0878</div>
+</div>
+<span class="operator-check hidden absolute top-2.5 right-2.5 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 3. Indosat Ooredoo -->
+<button class="operator-card relative flex items-center gap-space-sm p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-operator="Indosat Ooredoo" type="button">
+<div class="w-10 h-10 rounded-lg bg-warning/15 text-tertiary flex items-center justify-center shrink-0 font-headline-sm text-headline-sm">
+                  IM3
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface truncate">Indosat Ooredoo</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">0814 / 0815 / 0857</div>
+</div>
+<span class="operator-check hidden absolute top-2.5 right-2.5 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 4. Tri (3) -->
+<button class="operator-card relative flex items-center gap-space-sm p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-operator="Tri (3)" type="button">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-text-primary flex items-center justify-center shrink-0 font-headline-sm text-headline-sm">
+                  3
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface truncate">Tri (3)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">0895 / 0896 / 0898</div>
+</div>
+<span class="operator-check hidden absolute top-2.5 right-2.5 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 5. Smartfren -->
+<button class="operator-card relative flex items-center gap-space-sm p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-operator="Smartfren" type="button">
+<div class="w-10 h-10 rounded-lg bg-error-container text-error flex items-center justify-center shrink-0 font-headline-sm text-headline-sm">
+                  SF
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface truncate">Smartfren</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">0881 / 0882 / 0888</div>
+</div>
+<span class="operator-check hidden absolute top-2.5 right-2.5 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 6. AXIS -->
+<button class="operator-card relative flex items-center gap-space-sm p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-operator="AXIS" type="button">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center shrink-0 font-headline-sm text-headline-sm">
+                  AX
+                </div>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface truncate">AXIS</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">0831 / 0832 / 0838</div>
+</div>
+<span class="operator-check hidden absolute top-2.5 right-2.5 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+</div>
+</div>
+<!-- Phone Number Input Section -->
+<div class="mb-space-lg pt-space-md border-t border-border dark:border-outline-variant">
+<label class="block font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface mb-space-sm" for="phone-input">
+              Nomor Handphone
+            </label>
+<div class="relative">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant dark:text-inverse-on-surface absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">
+                smartphone
+              </span>
+<input class="w-full h-12 pl-11 pr-4 rounded-lg bg-surface dark:bg-on-surface border border-border dark:border-outline-variant font-body-lg text-body-lg text-text-primary dark:text-inverse-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="phone-input" placeholder="Contoh: 081234567890" type="tel" value="081234567890"/>
+</div>
+<div class="mt-space-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-space-xs">
+<div class="flex items-center gap-1.5 text-success font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span id="detected-operator-text">Nomor Telkomsel terdeteksi</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">
+                Masukkan nomor handphone 10–13 digit yang diawali 08.
+              </p>
+</div>
+</div>
+<!-- Product Tabs -->
+<div class="border-b border-border dark:border-outline-variant mb-space-lg">
+<div class="flex items-center gap-space-xl" role="tablist">
+<button aria-selected="true" class="pb-3 border-b-2 border-primary-container text-primary-container font-label-lg text-label-lg transition-colors" id="tab-pulsa" role="tab" type="button">
+                Pulsa
+              </button>
+<button aria-selected="false" class="pb-3 border-b-2 border-transparent text-on-surface-variant dark:text-inverse-on-surface hover:text-text-primary font-label-lg text-label-lg transition-colors" id="tab-paket" role="tab" type="button">
+                Paket Data
+              </button>
+</div>
+</div>
+<!-- Nominal Cards Grid (Pulsa) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-md" id="grid-pulsa">
+<!-- 1. Pulsa Rp10.000 -->
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="10000" data-product="Pulsa Rp10.000" data-total="11500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">Pulsa Rp10.000</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp11.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 2. Pulsa Rp25.000 -->
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="25000" data-product="Pulsa Rp25.000" data-total="26500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">Pulsa Rp25.000</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp26.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 3. Pulsa Rp50.000 (Selected) -->
+<button class="nominal-card relative p-space-md rounded-xl border-2 border-primary-container bg-surface-container-low dark:bg-on-surface text-left transition-all duration-200 card-hover" data-price="50000" data-product="Pulsa Rp50.000" data-total="51500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">Pulsa Rp50.000</div>
+<div class="font-body-sm text-body-sm text-primary-container font-label-md">Harga Rp51.500</div>
+<span class="nominal-check absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 4. Pulsa Rp100.000 -->
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="100000" data-product="Pulsa Rp100.000" data-total="101500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">Pulsa Rp100.000</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp101.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<!-- 5. Pulsa Rp200.000 -->
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="200000" data-product="Pulsa Rp200.000" data-total="201500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">Pulsa Rp200.000</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp201.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+</div>
+<!-- Nominal Cards Grid (Paket Data - Hidden by default) -->
+<div class="hidden grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-md" id="grid-paket">
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="35000" data-product="Paket Data 5 GB (30 Hari)" data-total="36500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">5 GB / 30 Hari</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp36.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="65000" data-product="Paket Data 15 GB (30 Hari)" data-total="66500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">15 GB / 30 Hari</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp66.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+<button class="nominal-card relative p-space-md rounded-xl border border-border dark:border-outline-variant bg-surface dark:bg-inverse-surface text-left transition-all duration-200 card-hover" data-price="100000" data-product="Paket Data 30 GB (30 Hari)" data-total="101500" type="button">
+<div class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-1">30 GB / 30 Hari</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Harga Rp101.500</div>
+<span class="nominal-check hidden absolute top-3 right-3 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 5. RIGHT COLUMN (35% width - Sticky Payment Summary) -->
+<aside class="w-full lg:w-[35%] lg:sticky lg:top-24">
+<div class="bg-surface dark:bg-inverse-surface border border-border dark:border-outline-variant rounded-xl p-space-lg card-shadow">
+<h2 class="font-headline-sm text-headline-sm text-text-primary dark:text-inverse-on-surface mb-space-md">Rincian Pembelian</h2>
+<div class="space-y-3 font-body-md text-body-md">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant dark:text-inverse-on-surface">Operator</span>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface" id="summary-operator">Telkomsel</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant dark:text-inverse-on-surface">Nomor Tujuan</span>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface" id="summary-phone">081234567890</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant dark:text-inverse-on-surface">Produk</span>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface" id="summary-product">Pulsa Rp50.000</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant dark:text-inverse-on-surface">Harga Pulsa</span>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface" id="summary-price">Rp50.000</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant dark:text-inverse-on-surface">Biaya Admin</span>
+<span class="font-label-lg text-label-lg text-text-primary dark:text-inverse-on-surface">Rp1.500</span>
+</div>
+</div>
+<hr class="my-space-md border-border dark:border-outline-variant"/>
+<div class="flex items-center justify-between mb-space-lg">
+<span class="font-title-md text-title-md text-text-primary dark:text-inverse-on-surface">Total Pembayaran</span>
+<span class="font-headline-lg text-headline-lg text-primary-container dark:text-inverse-primary" id="summary-total">Rp51.500</span>
+</div>
+<button class="w-full py-3 px-5 rounded-lg bg-primary-container hover:bg-primary-hover text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-space-sm transition-colors duration-200" type="button">
+<span>Lanjutkan Pembayaran</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<div class="mt-space-md flex items-center justify-center gap-1.5 text-on-surface-variant dark:text-inverse-on-surface font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]">shield</span>
+<span>Transaksi ini merupakan simulasi pembayaran.</span>
+</div>
+</div>
+</aside>
+</div>
+<!-- 6. INFORMATION SECTION -->
+<section class="mt-space-lg">
+<div class="bg-surface-container-low dark:bg-inverse-surface border border-primary-fixed dark:border-outline-variant rounded-xl p-space-lg flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">info</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-text-primary dark:text-inverse-on-surface mb-space-sm">Informasi Pembelian</h3>
+<ul class="list-disc list-inside space-y-1 font-body-md text-body-md text-on-surface-variant dark:text-inverse-on-surface">
+<li>Pastikan nomor tujuan sudah benar.</li>
+<li>Pulsa atau paket data dikirim setelah pembayaran berhasil.</li>
+<li>Transaksi merupakan simulasi untuk keperluan akademik.</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- 7. FOOTER -->
+<footer class="bg-surface dark:bg-inverse-surface border-t border-border dark:border-outline-variant mt-auto">
+<div class="max-w-7xl mx-auto px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col sm:flex-row items-center gap-space-sm text-center sm:text-left">
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold">FikriPay</span>
+<span class="hidden sm:inline text-border dark:text-outline-variant">|</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">Semua Pembayaran, Satu Solusi.</span>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-space-lg">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Bantuan</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Kebijakan Privasi</a>
+</div>
+<div class="text-center md:text-right font-body-sm text-body-sm text-on-surface-variant dark:text-inverse-on-surface">
+<div>© 2026 FikriPay. All rights reserved.</div>
+<div>Aplikasi simulasi untuk keperluan akademik.</div>
+</div>
+</div>
+</footer>
+<script>
+    // Dark Mode Toggle
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    themeToggleBtn.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      htmlEl.classList.toggle('light');
+    });
+
+    // Format Rupiah
+    function formatRupiah(num) {
+      return 'Rp' + Number(num).toLocaleString('id-ID');
+    }
+
+    // Operator Selection
+    const operatorCards = document.querySelectorAll('.operator-card');
+    const summaryOperator = document.getElementById('summary-operator');
+    const detectedOperatorText = document.getElementById('detected-operator-text');
+
+    operatorCards.forEach(card => {
+      card.addEventListener('click', () => {
+        operatorCards.forEach(c => {
+          c.classList.remove('border-2', 'border-primary-container', 'bg-surface-container-low', 'dark:bg-on-surface');
+          c.classList.add('border', 'border-border', 'dark:border-outline-variant', 'bg-surface', 'dark:bg-inverse-surface');
+          c.querySelector('.operator-check').classList.add('hidden');
+        });
+        card.classList.remove('border', 'border-border', 'dark:border-outline-variant', 'bg-surface', 'dark:bg-inverse-surface');
+        card.classList.add('border-2', 'border-primary-container', 'bg-surface-container-low', 'dark:bg-on-surface');
+        card.querySelector('.operator-check').classList.remove('hidden');
+
+        const opName = card.getAttribute('data-operator');
+        summaryOperator.textContent = opName;
+        detectedOperatorText.textContent = `Nomor ${opName} terdeteksi`;
+      });
+    });
+
+    // Phone Input Sync
+    const phoneInput = document.getElementById('phone-input');
+    const summaryPhone = document.getElementById('summary-phone');
+    phoneInput.addEventListener('input', (e) => {
+      summaryPhone.textContent = e.target.value || '-';
+    });
+
+    // Product Tabs
+    const tabPulsa = document.getElementById('tab-pulsa');
+    const tabPaket = document.getElementById('tab-paket');
+    const gridPulsa = document.getElementById('grid-pulsa');
+    const gridPaket = document.getElementById('grid-paket');
+
+    tabPulsa.addEventListener('click', () => {
+      tabPulsa.classList.add('border-primary-container', 'text-primary-container');
+      tabPulsa.classList.remove('border-transparent', 'text-on-surface-variant');
+      tabPaket.classList.remove('border-primary-container', 'text-primary-container');
+      tabPaket.classList.add('border-transparent', 'text-on-surface-variant');
+      gridPulsa.classList.remove('hidden');
+      gridPaket.classList.add('hidden');
+    });
+
+    tabPaket.addEventListener('click', () => {
+      tabPaket.classList.add('border-primary-container', 'text-primary-container');
+      tabPaket.classList.remove('border-transparent', 'text-on-surface-variant');
+      tabPulsa.classList.remove('border-primary-container', 'text-primary-container');
+      tabPulsa.classList.add('border-transparent', 'text-on-surface-variant');
+      gridPaket.classList.remove('hidden');
+      gridPulsa.classList.add('hidden');
+    });
+
+    // Nominal Selection
+    const nominalCards = document.querySelectorAll('.nominal-card');
+    const summaryProduct = document.getElementById('summary-product');
+    const summaryPrice = document.getElementById('summary-price');
+    const summaryTotal = document.getElementById('summary-total');
+
+    nominalCards.forEach(card => {
+      card.addEventListener('click', () => {
+        nominalCards.forEach(c => {
+          c.classList.remove('border-2', 'border-primary-container', 'bg-surface-container-low', 'dark:bg-on-surface');
+          c.classList.add('border', 'border-border', 'dark:border-outline-variant', 'bg-surface', 'dark:bg-inverse-surface');
+          c.querySelector('.nominal-check').classList.add('hidden');
+        });
+        card.classList.remove('border', 'border-border', 'dark:border-outline-variant', 'bg-surface', 'dark:bg-inverse-surface');
+        card.classList.add('border-2', 'border-primary-container', 'bg-surface-container-low', 'dark:bg-on-surface');
+        card.querySelector('.nominal-check').classList.remove('hidden');
+
+        summaryProduct.textContent = card.getAttribute('data-product');
+        summaryPrice.textContent = formatRupiah(card.getAttribute('data-price'));
+        summaryTotal.textContent = formatRupiah(card.getAttribute('data-total'));
+      });
+    });
+  </script>
+</body></html>

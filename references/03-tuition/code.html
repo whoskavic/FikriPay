@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Biaya Kuliah - FikriPay</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface-variant": "#434655",
+            "surface-container-high": "#dce9ff",
+            "secondary-fixed-dim": "#c0c7d0",
+            "error-container": "#ffdad6",
+            "secondary-container": "#dce3ec",
+            "inverse-surface": "#213145",
+            "warning": "#F59E0B",
+            "inverse-primary": "#b4c5ff",
+            "on-secondary-container": "#5e656d",
+            "danger": "#DC2626",
+            "primary-fixed-dim": "#b4c5ff",
+            "tertiary-container": "#bc4800",
+            "surface-container-highest": "#d3e4fe",
+            "on-tertiary-container": "#ffede6",
+            "primary-fixed": "#dbe1ff",
+            "surface-variant": "#d3e4fe",
+            "surface-container": "#e5eeff",
+            "surface-tint": "#0053db",
+            "on-background": "#0b1c30",
+            "secondary": "#585f67",
+            "surface-bright": "#f8f9ff",
+            "on-primary-fixed-variant": "#003ea8",
+            "on-secondary-fixed-variant": "#40484f",
+            "surface-dim": "#cbdbf5",
+            "text-primary": "#0F172A",
+            "error": "#ba1a1a",
+            "on-secondary": "#ffffff",
+            "on-tertiary-fixed-variant": "#7d2d00",
+            "background": "#F8FAFC",
+            "on-tertiary-fixed": "#360f00",
+            "surface-container-low": "#eff4ff",
+            "success": "#16A34A",
+            "tertiary-fixed-dim": "#ffb596",
+            "outline": "#737686",
+            "on-primary": "#ffffff",
+            "tertiary": "#943700",
+            "primary-container": "#2563eb",
+            "on-tertiary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface": "#FFFFFF",
+            "border": "#E2E8F0",
+            "primary": "#004ac6",
+            "on-error": "#ffffff",
+            "secondary-fixed": "#dce3ec",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed": "#151c23",
+            "tertiary-fixed": "#ffdbcd",
+            "on-primary-fixed": "#00174b",
+            "on-primary-container": "#eeefff",
+            "primary-hover": "#1D4ED8",
+            "on-surface": "#0b1c30",
+            "outline-variant": "#c3c6d7",
+            "inverse-on-surface": "#eaf1ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem",
+            "margin": "1.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-text-primary min-h-screen flex flex-col antialiased">
+<!-- 1. HEADER -->
+<header class="bg-surface dark:bg-inverse-surface sticky top-0 z-30 shadow-sm">
+<div class="max-w-7xl mx-auto px-margin h-16 flex items-center justify-between">
+<!-- Brand Logo -->
+<a class="font-headline-md text-headline-md text-primary dark:text-inverse-primary font-bold tracking-tight flex items-center gap-2" href="#">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-headline-sm text-headline-sm">F</span>
+<span>FikriPay</span>
+</a>
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-8 h-full">
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Bayar Tagihan</a>
+<a class="border-b-2 border-primary-container dark:border-inverse-primary text-primary-container dark:text-inverse-primary pb-1 font-label-lg text-label-lg transition-colors duration-200" href="#">Biaya Kuliah</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pulsa &amp; Paket Data</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface pb-1 font-label-lg text-label-lg hover:text-primary-hover dark:hover:text-inverse-primary transition-colors duration-200" href="#">Riwayat</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-4">
+<button aria-label="Toggle theme" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-primary-container transition-colors duration-200 flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span>
+</button>
+<div class="h-6 w-px bg-border"></div>
+<button class="flex items-center gap-2.5 py-1.5 px-2 rounded-lg hover:bg-surface-container-low transition-colors duration-200" type="button">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-primary-container flex items-center justify-center font-label-md text-label-md">
+            FP
+          </div>
+<span class="font-label-lg text-label-lg text-text-primary hidden sm:inline">Fikri</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span>
+</button>
+</div>
+</div>
+</header>
+<!-- MAIN CONTAINER -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-margin py-space-xl space-y-space-lg">
+<!-- 2. PAGE INTRODUCTION -->
+<section class="space-y-space-xs">
+<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<a class="hover:text-primary-container transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary-container font-label-md text-label-md">Biaya Kuliah</span>
+</nav>
+<h1 class="font-headline-lg text-headline-lg text-text-primary">Biaya Kuliah</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Kelola dan bayar tagihan perkuliahan Anda dengan mudah.</p>
+</section>
+<!-- 3. SEARCH SECTION -->
+<section class="bg-surface border border-border rounded-xl p-space-lg shadow-[0_1px_3px_rgba(15,23,42,0.04)]">
+<h2 class="font-headline-sm text-headline-sm text-text-primary mb-space-md">Cari Tagihan Kuliah</h2>
+<!-- Tabs -->
+<div class="flex items-center gap-6 border-b border-border mb-space-lg">
+<button class="flex items-center gap-2 pb-3 border-b-2 border-primary-container text-primary-container font-label-lg text-label-lg" type="button">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span>Berdasarkan NIM</span>
+</button>
+<button class="flex items-center gap-2 pb-3 text-on-surface-variant hover:text-text-primary font-label-lg text-label-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">qr_code_2</span>
+<span>Kode Tagihan</span>
+</button>
+</div>
+<!-- Horizontal Form (Berdasarkan NIM) -->
+<form class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-start">
+<!-- Field 1: Perguruan Tinggi -->
+<div class="md:col-span-5">
+<label class="block font-label-md text-label-md text-text-primary mb-1.5" for="university">Perguruan Tinggi</label>
+<div class="relative">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">account_balance</span>
+<select class="w-full h-11 pl-10 pr-10 bg-surface border border-border rounded-lg font-body-md text-body-md text-text-primary focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="university">
+<option selected="">Universitas Pamulang</option>
+<option>Universitas Indonesia</option>
+<option>Institut Teknologi Bandung</option>
+</select>
+</div>
+</div>
+<!-- Field 2: Nomor Induk Mahasiswa -->
+<div class="md:col-span-4">
+<label class="block font-label-md text-label-md text-text-primary mb-1.5" for="nim">Nomor Induk Mahasiswa</label>
+<div class="relative">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">badge</span>
+<input class="w-full h-11 pl-10 pr-3 bg-surface border border-border rounded-lg font-body-md text-body-md text-text-primary focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-shadow" id="nim" type="text" value="231011401029"/>
+</div>
+<p class="mt-1.5 font-body-sm text-body-sm text-on-surface-variant">Masukkan 12 digit NIM yang terdaftar.</p>
+</div>
+<!-- Button -->
+<div class="md:col-span-3 md:pt-[22px]">
+<button class="w-full h-11 px-5 bg-primary-container hover:bg-primary-hover text-on-primary font-label-lg text-label-lg rounded-lg transition-colors duration-200 flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">search</span>
+<span>Lihat Tagihan Semester</span>
+</button>
+</div>
+</form>
+</section>
+<!-- 4. STUDENT INFORMATION -->
+<section class="bg-surface-container-low border border-surface-container-high rounded-xl p-space-md flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">school</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-2">
+<div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Nama Mahasiswa</p>
+<p class="font-label-lg text-label-lg text-text-primary">M. Fikri Avishena Parinduri</p>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">NIM</p>
+<p class="font-label-lg text-label-lg text-text-primary">231011401029</p>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Program Studi</p>
+<p class="font-label-lg text-label-lg text-text-primary">Teknik Informatika</p>
+</div>
+<div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Semester</p>
+<p class="font-label-lg text-label-lg text-text-primary">Ganjil 2026/2027</p>
+</div>
+</div>
+</div>
+<div class="shrink-0">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface text-success border border-success/20 font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+          Mahasiswa Aktif
+        </span>
+</div>
+</section>
+<!-- 5. MAIN CONTENT (Two-column layout: Left 68%, Right 32%) -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN — TUITION INSTALLMENTS (8 cols ~ 68%) -->
+<div class="lg:col-span-8 bg-surface border border-border rounded-xl p-space-lg shadow-[0_1px_3px_rgba(15,23,42,0.04)]">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[22px] text-primary-container">receipt_long</span>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Daftar Tagihan Semester</h2>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="font-body-md text-body-md text-on-surface-variant">3 dari 8 cicilan telah lunas</span>
+<span class="font-label-md text-label-md text-primary-container">37.5%</span>
+</div>
+<div class="w-full h-2 bg-border rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 37.5%;"></div>
+</div>
+</div>
+<!-- Data Table -->
+<div class="border border-border rounded-lg overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-background border-b border-border">
+<th class="py-3 px-4 w-12">
+<input aria-label="Pilih semua cicilan yang belum lunas" class="w-4 h-4 rounded border-border text-primary-container focus:ring-primary-container cursor-pointer" id="select-all" type="checkbox"/>
+</th>
+<th class="py-3 px-3 font-label-md text-label-md text-on-surface-variant w-14">No.</th>
+<th class="py-3 px-3 font-label-md text-label-md text-on-surface-variant">Deskripsi Tagihan</th>
+<th class="py-3 px-4 font-label-md text-label-md text-on-surface-variant text-right">Jumlah</th>
+<th class="py-3 px-4 font-label-md text-label-md text-on-surface-variant text-right">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border font-body-md text-body-md" id="installment-table-body">
+<!-- Row 1: Lunas -->
+<tr class="text-on-surface-variant bg-surface">
+<td class="py-3.5 px-4">
+<input class="w-4 h-4 rounded border-border bg-background text-on-surface-variant cursor-not-allowed opacity-50" disabled="" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3">1</td>
+<td class="py-3.5 px-3">Cicilan SPP ke-1</td>
+<td class="py-3.5 px-4 text-right font-medium">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-md text-label-md">Lunas</span>
+</td>
+</tr>
+<!-- Row 2: Lunas -->
+<tr class="text-on-surface-variant bg-surface">
+<td class="py-3.5 px-4">
+<input class="w-4 h-4 rounded border-border bg-background text-on-surface-variant cursor-not-allowed opacity-50" disabled="" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3">2</td>
+<td class="py-3.5 px-3">Cicilan SPP ke-2</td>
+<td class="py-3.5 px-4 text-right font-medium">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-md text-label-md">Lunas</span>
+</td>
+</tr>
+<!-- Row 3: Lunas -->
+<tr class="text-on-surface-variant bg-surface">
+<td class="py-3.5 px-4">
+<input class="w-4 h-4 rounded border-border bg-background text-on-surface-variant cursor-not-allowed opacity-50" disabled="" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3">3</td>
+<td class="py-3.5 px-3">Cicilan SPP ke-3</td>
+<td class="py-3.5 px-4 text-right font-medium">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-success/10 text-success font-label-md text-label-md">Lunas</span>
+</td>
+</tr>
+<!-- Row 4: Selected -->
+<tr class="bg-surface-container-low text-text-primary transition-colors">
+<td class="py-3.5 px-4">
+<input checked="" class="installment-checkbox w-4 h-4 rounded border-border text-primary-container focus:ring-primary-container cursor-pointer" data-amount="750000" data-name="Cicilan SPP ke-4" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3 font-medium">4</td>
+<td class="py-3.5 px-3 font-medium">Cicilan SPP ke-4</td>
+<td class="py-3.5 px-4 text-right font-semibold">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning/15 text-warning font-label-md text-label-md">Belum Lunas</span>
+</td>
+</tr>
+<!-- Row 5: Selected -->
+<tr class="bg-surface-container-low text-text-primary transition-colors">
+<td class="py-3.5 px-4">
+<input checked="" class="installment-checkbox w-4 h-4 rounded border-border text-primary-container focus:ring-primary-container cursor-pointer" data-amount="750000" data-name="Cicilan SPP ke-5" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3 font-medium">5</td>
+<td class="py-3.5 px-3 font-medium">Cicilan SPP ke-5</td>
+<td class="py-3.5 px-4 text-right font-semibold">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning/15 text-warning font-label-md text-label-md">Belum Lunas</span>
+</td>
+</tr>
+<!-- Row 6: Unselected -->
+<tr class="bg-surface hover:bg-background text-text-primary transition-colors">
+<td class="py-3.5 px-4">
+<input class="installment-checkbox w-4 h-4 rounded border-border text-primary-container focus:ring-primary-container cursor-pointer" data-amount="750000" data-name="Cicilan SPP ke-6" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3">6</td>
+<td class="py-3.5 px-3">Cicilan SPP ke-6</td>
+<td class="py-3.5 px-4 text-right font-medium">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning/15 text-warning font-label-md text-label-md">Belum Lunas</span>
+</td>
+</tr>
+<!-- Row 7: Unselected -->
+<tr class="bg-surface hover:bg-background text-text-primary transition-colors">
+<td class="py-3.5 px-4">
+<input class="installment-checkbox w-4 h-4 rounded border-border text-primary-container focus:ring-primary-container cursor-pointer" data-amount="750000" data-name="Cicilan SPP ke-7" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3">7</td>
+<td class="py-3.5 px-3">Cicilan SPP ke-7</td>
+<td class="py-3.5 px-4 text-right font-medium">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning/15 text-warning font-label-md text-label-md">Belum Lunas</span>
+</td>
+</tr>
+<!-- Row 8: Unselected -->
+<tr class="bg-surface hover:bg-background text-text-primary transition-colors">
+<td class="py-3.5 px-4">
+<input class="installment-checkbox w-4 h-4 rounded border-border text-primary-container focus:ring-primary-container cursor-pointer" data-amount="750000" data-name="Cicilan SPP ke-8" type="checkbox"/>
+</td>
+<td class="py-3.5 px-3">8</td>
+<td class="py-3.5 px-3">Cicilan SPP ke-8</td>
+<td class="py-3.5 px-4 text-right font-medium">Rp 750.000</td>
+<td class="py-3.5 px-4 text-right">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning/15 text-warning font-label-md text-label-md">Belum Lunas</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Compact Summary -->
+<div class="mt-space-lg pt-space-md border-t border-border grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<div class="bg-background rounded-lg p-3 border border-border">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Total Tagihan Semester</p>
+<p class="font-title-md text-title-md text-text-primary mt-0.5">Rp 6.000.000</p>
+</div>
+<div class="bg-background rounded-lg p-3 border border-border">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sudah Dibayar</p>
+<p class="font-title-md text-title-md text-success mt-0.5">Rp 2.250.000</p>
+</div>
+<div class="bg-background rounded-lg p-3 border border-border">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sisa Tagihan</p>
+<p class="font-title-md text-title-md text-text-primary mt-0.5">Rp 3.750.000</p>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN — PAYMENT SUMMARY (4 cols ~ 32%) -->
+<aside class="lg:col-span-4 bg-surface border border-border rounded-xl p-space-lg shadow-[0_1px_3px_rgba(15,23,42,0.04)] sticky top-24">
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Rincian Pembayaran</h2>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-primary-container font-label-md text-label-md" id="selected-count-badge">2 Cicilan Dipilih</span>
+</div>
+<!-- Selected Installments List -->
+<div class="space-y-2.5 mb-space-md min-h-[48px]" id="selected-list">
+<div class="flex items-center justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Cicilan SPP ke-4</span>
+<span class="font-medium text-text-primary">Rp 750.000</span>
+</div>
+<div class="flex items-center justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Cicilan SPP ke-5</span>
+<span class="font-medium text-text-primary">Rp 750.000</span>
+</div>
+</div>
+<hr class="border-border my-space-md"/>
+<!-- Subtotal & Admin -->
+<div class="space-y-2 font-body-md text-body-md">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Subtotal</span>
+<span class="font-medium text-text-primary" id="subtotal-amount">Rp 1.500.000</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Biaya Admin</span>
+<span class="font-medium text-text-primary" id="admin-amount">Rp 2.500</span>
+</div>
+</div>
+<hr class="border-border my-space-md"/>
+<!-- Total Pembayaran -->
+<div class="flex items-center justify-between mb-space-lg">
+<span class="font-label-lg text-label-lg text-text-primary">Total Pembayaran</span>
+<span class="font-headline-lg text-headline-lg text-primary-container" id="total-amount">Rp 1.502.500</span>
+</div>
+<!-- Actions -->
+<div class="space-y-2.5">
+<button class="w-full h-11 px-5 bg-primary-container hover:bg-primary-hover text-on-primary font-label-lg text-label-lg rounded-lg transition-colors duration-200 flex items-center justify-center gap-2" id="pay-button" type="button">
+<span>Lanjutkan Pembayaran</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<button class="w-full py-2 text-on-surface-variant hover:text-text-primary font-label-lg text-label-lg rounded-lg transition-colors duration-200" id="clear-selection" type="button">
+            Batalkan Pilihan
+          </button>
+</div>
+<!-- Simulation Notice -->
+<div class="mt-space-md pt-space-md border-t border-border flex items-center justify-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-primary-container">verified_user</span>
+<span>Transaksi ini merupakan simulasi pembayaran.</span>
+</div>
+</aside>
+</section>
+<!-- 6. INFORMATION SECTION -->
+<section class="bg-surface-container-low border border-surface-container-high rounded-xl p-space-lg">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">info</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-title-md text-title-md text-text-primary">Informasi Pembayaran Kuliah</h3>
+<ul class="list-disc list-inside space-y-1.5 font-body-md text-body-md text-on-surface-variant">
+<li>Anda dapat memilih lebih dari satu cicilan dalam satu transaksi.</li>
+<li>Cicilan yang sudah lunas tidak dapat dipilih kembali.</li>
+<li>Pastikan NIM dan identitas mahasiswa sudah sesuai.</li>
+<li>Bukti pembayaran dapat diunduh setelah transaksi berhasil.</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- 7. FOOTER -->
+<footer class="bg-surface dark:bg-inverse-surface border-t border-border dark:border-outline-variant mt-auto">
+<div class="max-w-7xl mx-auto px-margin py-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+<span class="font-headline-md text-headline-md text-primary dark:text-inverse-primary">FikriPay</span>
+<span class="hidden sm:inline text-border">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Semua Pembayaran, Satu Solusi.</span>
+</div>
+<div class="flex items-center gap-6">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary-hover transition-colors duration-200" href="#">Bantuan</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary-hover transition-colors duration-200" href="#">Syarat &amp; Ketentuan</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary-hover transition-colors duration-200" href="#">Kebijakan Privasi</a>
+</div>
+<div class="text-center sm:text-right">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 FikriPay. All rights reserved.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant/80">Aplikasi simulasi untuk keperluan akademik.</p>
+</div>
+</div>
+</footer>
+<!-- Interactive Script for Installment Selection -->
+<script>
+    (function () {
+      const checkboxes = document.querySelectorAll('.installment-checkbox');
+      const selectAll = document.getElementById('select-all');
+      const selectedList = document.getElementById('selected-list');
+      const selectedBadge = document.getElementById('selected-count-badge');
+      const subtotalEl = document.getElementById('subtotal-amount');
+      const adminEl = document.getElementById('admin-amount');
+      const totalEl = document.getElementById('total-amount');
+      const clearBtn = document.getElementById('clear-selection');
+      const payBtn = document.getElementById('pay-button');
+      const ADMIN_FEE = 2500;
+
+      function formatRupiah(num) {
+        return 'Rp ' + num.toLocaleString('id-ID');
+      }
+
+      function updateSummary() {
+        const selected = Array.from(checkboxes).filter(cb => cb.checked);
+        const count = selected.length;
+
+        // Update badge
+        selectedBadge.textContent = `${count} Cicilan Dipilih`;
+
+        // Update row highlights
+        checkboxes.forEach(cb => {
+          const row = cb.closest('tr');
+          if (cb.checked) {
+            row.classList.remove('bg-surface', 'hover:bg-background');
+            row.classList.add('bg-surface-container-low');
+          } else {
+            row.classList.remove('bg-surface-container-low');
+            row.classList.add('bg-surface', 'hover:bg-background');
+          }
+        });
+
+        // Update list
+        if (count === 0) {
+          selectedList.innerHTML = '<p class="font-body-md text-body-md text-on-surface-variant italic">Belum ada cicilan yang dipilih.</p>';
+          subtotalEl.textContent = 'Rp 0';
+          adminEl.textContent = 'Rp 0';
+          totalEl.textContent = 'Rp 0';
+          payBtn.disabled = true;
+          payBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        } else {
+          let subtotal = 0;
+          selectedList.innerHTML = selected.map(cb => {
+            const name = cb.dataset.name;
+            const amount = parseInt(cb.dataset.amount, 10);
+            subtotal += amount;
+            return `
+              <div class="flex items-center justify-between font-body-md text-body-md">
+                <span class="text-on-surface-variant">${name}</span>
+                <span class="font-medium text-text-primary">${formatRupiah(amount)}</span>
+              </div>
+            `;
+          }).join('');
+
+          subtotalEl.textContent = formatRupiah(subtotal);
+          adminEl.textContent = formatRupiah(ADMIN_FEE);
+          totalEl.textContent = formatRupiah(subtotal + ADMIN_FEE);
+          payBtn.disabled = false;
+          payBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        }
+
+        // Update select-all state
+        selectAll.checked = count === checkboxes.length;
+        selectAll.indeterminate = count > 0 && count < checkboxes.length;
+      }
+
+      checkboxes.forEach(cb => cb.addEventListener('change', updateSummary));
+
+      selectAll.addEventListener('change', () => {
+        checkboxes.forEach(cb => {
+          cb.checked = selectAll.checked;
+        });
+        updateSummary();
+      });
+
+      clearBtn.addEventListener('click', () => {
+        checkboxes.forEach(cb => {
+          cb.checked = false;
+        });
+        updateSummary();
+      });
+
+      updateSummary();
+    })();
+  </script>
+</body></html>

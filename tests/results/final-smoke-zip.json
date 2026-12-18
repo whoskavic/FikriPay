@@ -1,0 +1,150 @@
+{
+  "suite": "final-smoke-zip",
+  "ranAt": "2026-12-18T16:56:53.401Z",
+  "total": 28,
+  "pass": 28,
+  "fail": 0,
+  "notRun": 0,
+  "results": [
+    {
+      "status": "PASS",
+      "label": "index.html terbuka dari file:// dan Beranda tampil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Menu tagihan berfungsi",
+      "extra": "#/tagihan/pln aria-current=page"
+    },
+    {
+      "status": "PASS",
+      "label": "Menu kuliah berfungsi",
+      "extra": "#/kuliah aria-current=page"
+    },
+    {
+      "status": "PASS",
+      "label": "Menu pulsa berfungsi",
+      "extra": "#/pulsa aria-current=page"
+    },
+    {
+      "status": "PASS",
+      "label": "Menu riwayat berfungsi",
+      "extra": "#/riwayat aria-current=page"
+    },
+    {
+      "status": "PASS",
+      "label": "Menu beranda berfungsi",
+      "extra": "#/beranda aria-current=page"
+    },
+    {
+      "status": "PASS",
+      "label": "PLN: lanjut ke VA",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "PLN: nomor VA BCA 16 digit",
+      "extra": "3900100001702350"
+    },
+    {
+      "status": "PASS",
+      "label": "PLN via VA berhasil (modal + struk Rp252.500)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: lanjut ke QRIS",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: QR tampil + countdown 5 menit",
+      "extra": "{\"engine\":\"qrcodejs\",\"cd\":\"05:00\"}"
+    },
+    {
+      "status": "PASS",
+      "label": "SPP via QRIS berhasil (struk Rp1.502.500)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: lanjut ke Teller",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: kode kasir unik FPK",
+      "extra": "FPK0003VEVA2"
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa via Teller berhasil (struk Rp51.500)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat tersimpan: +3 transaksi setelah reload",
+      "extra": "10 → 13"
+    },
+    {
+      "status": "PASS",
+      "label": "Status lunas tersimpan (PLN, SPP 4 & 5)",
+      "extra": "bill:pln:123456789012,spp:231011401029:4,spp:231011401029:5"
+    },
+    {
+      "status": "PASS",
+      "label": "PLN 123456789012 tampil Lunas & tidak bisa dibayar lagi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Progres SPP 5 dari 8 (62,5%)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat menampilkan transaksi baru",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Cetak Struk memanggil dialog cetak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Mode cetak: hanya area struk",
+      "extra": "{\"header\":\"none\",\"footer\":\"none\",\"area\":\"visible\"}"
+    },
+    {
+      "status": "PASS",
+      "label": "Unduh PDF menghasilkan file PDF valid",
+      "extra": "Struk-FikriPay-FKP-20261218-0003.pdf 8397B"
+    },
+    {
+      "status": "PASS",
+      "label": "Tema awal terang (prefers-color-scheme: light)",
+      "extra": "light"
+    },
+    {
+      "status": "PASS",
+      "label": "Dark mode aktif & tersimpan setelah reload",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Mobile 390px + dark: tanpa overflow horizontal di 7 halaman",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Menu mobile terbuka & navigasi berfungsi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tidak ada error JavaScript / resource gagal",
+      "extra": ""
+    }
+  ]
+}

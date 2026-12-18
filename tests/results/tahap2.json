@@ -1,0 +1,905 @@
+{
+  "suite": "tahap2",
+  "ranAt": "2026-12-18T16:54:20.401Z",
+  "total": 179,
+  "pass": 179,
+  "fail": 0,
+  "notRun": 0,
+  "results": [
+    {
+      "status": "PASS",
+      "label": "S1 Checkout PLN total Rp252.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 VA BCA 16 digit, prefix bank 39001",
+      "extra": "3900100001133098"
+    },
+    {
+      "status": "PASS",
+      "label": "S1 VA ditampilkan berkelompok 4 digit",
+      "extra": "3900 1000 0113 3098"
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Badge Menunggu Pembayaran",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Countdown VA (24 jam) berjalan",
+      "extra": "24:00:00"
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Instruksi tanpa label \"Tahap 1\"",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Tombol salin VA → toast disalin",
+      "extra": "check_circleNomor Virtual Account disalin.close"
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Label tombol berubah \"Tersalin\"",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Refresh: nomor VA sama",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Loading \"Memproses pembayaran...\" + tombol nonaktif",
+      "extra": "Memproses pembayaran..."
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Durasi proses 800–1500 ms (+overhead)",
+      "extra": "1052ms"
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Modal sukses tampil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Modal: total Rp252.500 & fokus di dalam modal",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 ID transaksi format FKP-YYYYMMDD-NNNN",
+      "extra": "FKP-20261218-0001"
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Struk: total, VA, status Berhasil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Status lunas tersimpan (bill:pln:123456789012)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Riwayat bertambah jadi 11",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Checkout aktif dihapus setelah sukses",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Tagihan kini Lunas, tidak bisa dibayar",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Membuat checkout untuk tagihan lunas ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Transaksi terakhir di beranda = PLN Rp252.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S1 Total pengeluaran bulan ini bertambah Rp252.500",
+      "extra": "Rp381.000 → Rp633.500"
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Checkout SPP total Rp1.502.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 QR dirender QRCode.js",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 QR bertanda SIMULASI",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Countdown QRIS mulai 05:00",
+      "extra": "05:00"
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Refresh: countdown tetap akurat (tidak reset)",
+      "extra": "05:00 → 04:57"
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Refresh: kode QR sama",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Pembayaran QRIS berhasil → struk",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Struk total Rp1.502.500 metode QRIS",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Progress 5 dari 8 / 62,5%",
+      "extra": "5 dari 8 cicilan telah lunas62,5%"
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Sisa tagihan Rp2.250.000",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Cicilan 4 & 5 kini Lunas (disabled)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Pilih semua = 3 sisa (Rp2.252.500)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S2 Checkout cicilan 4 lagi ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S3 Checkout pulsa total Rp51.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S3 Kode kasir unik format FPK####XXXXX",
+      "extra": "FPK0003563YB"
+    },
+    {
+      "status": "PASS",
+      "label": "S3 Kode tampil FPK-####-XXXXX",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S3 Daftar 3 lokasi kasir",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S3 Salin kode pembayaran",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S3 Pulsa via Teller berhasil Rp51.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S4 PDAM 11223344 via VA BNI → Rp127.500",
+      "extra": "Rp127.500"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Internet 1122334455 via QRIS → Rp352.500",
+      "extra": "Rp352.500"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Seminar SEM2026WEB01 via Teller → Rp152.500",
+      "extra": "Rp152.500"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Kode UTS 986248962486438 via VA Mandiri → Rp352.500",
+      "extra": "Rp352.500"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Paket Data Telkomsel 15 GB via VA BRI → Rp86.500",
+      "extra": "Rp86.500"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 PDAM kini lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Kode UTS kini Lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Prefix VA sesuai bank (BCA/BNI/Mandiri/BRI)",
+      "extra": "BCA:3900100001133098, BNI:9880800004938357, MANDIRI:8950800007583618, BRI:2621500008998378"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Semua kode pembayaran unik",
+      "extra": "8 kode"
+    },
+    {
+      "status": "PASS",
+      "label": "S4 Semua ID transaksi unik",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 QRIS kedaluwarsa: badge Kedaluwarsa + 00:00",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 QRIS kedaluwarsa: tombol bayar nonaktif + overlay",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Proses paksa setelah kedaluwarsa ditolak (expired)",
+      "extra": "expired"
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Buat QR baru: kode baru, timer 05:00, tombol aktif",
+      "extra": "QRS00099KNT3GQ8 → QRS001086MCK868"
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Dibuka ulang setelah lewat batas → langsung kedaluwarsa",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Manipulasi expiresAt (1 jam) ditolak → sesi 5 menit baru",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Ganti metode → checkout dengan metode terpilih",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Pilih metode sama → sesi QR dipertahankan",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Ganti ke VA BCA → nomor VA baru, QR lama batal",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Refresh saat memproses: tidak ada transaksi tersimpan",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Klik ganda/tiga kali → hanya 1 transaksi",
+      "extra": "process paralel: [true,true]"
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Tidak ada ID transaksi ganda",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Batal: dialog konfirmasi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Batal: kembali ke asal, checkout dihapus",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Batal: toast \"Pembayaran dibatalkan.\" tetap tampil setelah pindah halaman",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Batal: tagihan tetap belum lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Validasi ulang sebelum simpan: ditolak karena sudah lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Checkout palsu untuk tagihan lunas ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Instruksi tanpa checkout → empty state",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Gagal simpan (fp_paid_status): riwayat & status lunas tidak berubah (rollback)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Gagal simpan (fp_paid_status): pesan error + tetap di instruksi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Gagal simpan (fp_transactions): riwayat & status lunas tidak berubah (rollback)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Gagal simpan (fp_transactions): pesan error + tetap di instruksi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S5 Setelah penyimpanan pulih, pembayaran berhasil sekali",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Riwayat menampilkan semua transaksi (20)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Transaksi terbaru di baris pertama",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Filter metode Teller",
+      "extra": "4"
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Cari berdasarkan kode pembayaran kasir",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Filter layanan kuliah (4 seed + 2 baru)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Kartu Total Pengeluaran = jumlah transaksi",
+      "extra": "6938250"
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Grafik riwayat memuat bulan ini",
+      "extra": " Rp752.500, Okt: Rp201.500, Nov: Rp183.000, Des: Rp3.867.250"
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Struk dibuka ulang dari riwayat",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Cetak Struk memanggil window.print()",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Print CSS: hanya area struk terlihat",
+      "extra": "{\"header\":\"none\",\"hero\":\"none\",\"actions\":\"none\",\"footer\":\"none\",\"area\":\"visible\",\"after\":\"none\"}"
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Print preview (PDF Chrome) dibuat",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Unduh PDF (jsPDF) menghasilkan file PDF",
+      "extra": "Struk-FikriPay-FKP-20261218-0015.pdf 9130B"
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Toast unduh PDF",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Hapus riwayat → kosong",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Setelah hapus riwayat, PLN tetap lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Setelah hapus riwayat, progress SPP tetap 5/8",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Beranda: transaksi terakhir kosong, grafik Rp0",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Refresh: riwayat tetap kosong (tidak di-seed ulang)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Refresh: status lunas Internet tetap",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Transaksi baru setelah hapus riwayat tercatat (1)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Refresh: transaksi baru tetap ada",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Fallback: jsPDF tidak tersedia",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Fallback: dialog \"PDF tidak dapat dibuat\"",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Fallback: tombol Cetak / Simpan PDF memanggil window.print()",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S6 Fallback: QR placeholder SVG bila QRCode.js gagal",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Toast \"Tagihan ditemukan\" muncul",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Toast halaman sebelumnya dihapus saat pindah halaman",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tidak ada error console / request gagal (suite utama)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S7 beranda @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 tagihan/pln @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah/kode @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa/data @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 checkout @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pembayaran @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 struk @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 riwayat @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 bantuan @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 halaman-tidak-ada @1440 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 beranda @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 tagihan/pln @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah/kode @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa/data @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 checkout @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pembayaran @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 struk @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 riwayat @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 bantuan @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 halaman-tidak-ada @768 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 beranda @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 tagihan/pln @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah/kode @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa/data @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 checkout @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pembayaran @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 struk @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 riwayat @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 bantuan @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 halaman-tidak-ada @390 light",
+      "extra": "overflow=0 theme=light h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 beranda @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 tagihan/pln @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah/kode @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa/data @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 checkout @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pembayaran @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 struk @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 riwayat @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 bantuan @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 halaman-tidak-ada @1440 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 beranda @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 tagihan/pln @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah/kode @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa/data @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 checkout @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pembayaran @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 struk @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 riwayat @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 bantuan @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 halaman-tidak-ada @768 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 beranda @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 tagihan/pln @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 kuliah/kode @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pulsa/data @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 checkout @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 pembayaran @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 struk @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 riwayat @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 bantuan @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 halaman-tidak-ada @390 dark",
+      "extra": "overflow=0 theme=dark h=true"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 SPP mobile: tampilan kartu tanpa geser, status terlihat",
+      "extra": "{\"scroll\":0,\"visible\":true,\"display\":\"grid\",\"label\":\"block\"}"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 SPP mobile: label \"Pilih semua\" berfungsi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "S7 Toast mobile di atas, di bawah header",
+      "extra": "{\"top\":80,\"headerBottom\":73}"
+    },
+    {
+      "status": "PASS",
+      "label": "S7 Tidak ada error console di semua halaman/viewport",
+      "extra": ""
+    }
+  ]
+}

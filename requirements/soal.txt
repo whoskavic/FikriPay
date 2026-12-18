@@ -1,0 +1,159 @@
+UJIAN PEMROGRAMAN WEB
+Fokus: Frontend Development (View Layer)
+Judul Project:
+Aplikasi Web Pembayaran Tagihan Multi-Layanan & Pengisian Pulsa (Bill Payment & Top-Up Application)
+1. Deskripsi Tugas
+Anda diminta membangun sebuah aplikasi web frontend yang mensimulasikan proses pembayaran berbagai tagihan rutin masyarakat Indonesia serta pengisian pulsa/paket data. Aplikasi ini sepenuhnya berjalan di sisi klien (client-side) tanpa backend server nyata.
+Tugas ini menekankan pada:
+Perancangan antarmuka pengguna (UI) yang intuitif, modern, dan responsif
+Pengelolaan state dan interaktivitas menggunakan Vanilla JavaScript
+Simulasi alur pembayaran yang realistis (mirip aplikasi seperti Tokopedia, Dana, atau PLN Mobile)
+data dapat Disimpan dalam LocalStorage
+Pengalaman pengguna (UX) yang baik: loading state, validasi form, notifikasi, konfirmasi, dan bukti transaksi
+NIM Ganjil Fokus mempercantik tampilan Desktop
+NIM Genap Fokus mempercantik tampilan Mobile
+Tema aplikasi: "BayarKita" atau nama lain yang kreatif (mahasiswa boleh memberi nama sendiri).
+2. Tujuan Pembelajaran (Learning Outcomes)
+Setelah menyelesaikan tugas ini, mahasiswa diharapkan mampu:
+Merancang dan mengimplementasikan layout responsif menggunakan CSS modern (Flexbox/Grid) atau framework CSS (Tailwind/Bootstrap via CDN).
+Menguasai DOM manipulation, event handling, dan dynamic content rendering dengan JavaScript.
+Menerapkan form handling yang baik: validasi input, error handling, dan user feedback.
+Mengelola state aplikasi secara client-side (object JavaScript + localStorage).
+Membangun alur user journey yang lengkap: input → validasi → preview → konfirmasi → hasil.
+Menerapkan prinsip accessibility (ARIA, semantic HTML, keyboard navigation) dan mobile-first design.
+Mendokumentasikan proyek dengan baik (README + komentar kode).
+Buat Video Tutorial Penggunaan Aplikasinya dengan maksimal durasi 5 Menit, Unggah Ke Youtube
+3. Fitur Wajib yang Harus Diimplementasikan
+3.1 Halaman / Section Utama (Minimal)
+Aplikasi minimal memiliki 4–5 section/view yang bisa diakses via navbar atau tab navigation (SPA style):
+Opsional (nilai tambah):
+Halaman Profil User (fake login)
+Halaman Bantuan/FAQ
+Dark/Light mode toggle
+3.2 Detail Fitur per Kategori
+A. Tagihan Umum (Listrik/PLN, PDAM, Internet, Seminar)
+Form Input
+Input utama: Nomor Pelanggan / ID Pelanggan / No. Referensi
+Tombol "Cek Tagihan"
+Validasi: minimal 8–12 karakter, hanya angka (kecuali untuk Seminar bisa alphanumeric)
+Hasil Cek Tagihan (tampil di card atau modal)
+Nama Pelanggan
+Alamat / Periode Tagihan
+Jumlah Tagihan Pokok + Denda (jika ada)
+Total yang harus dibayar
+Tanggal jatuh tempo
+Pilihan Metode Pembayaran (wajib 3 metode):
+Virtual Account → Generate nomor VA unik (simulasi) + instruksi transfer bank (BCA, BNI, Mandiri, dll)
+QRIS → Tampilkan QR code simulasi (bisa pakai CDN qrcode.js atau gambar placeholder + countdown timer 5 menit)
+Bayar di Teller / Kasir → Tampilkan kode pembayaran + daftar lokasi/alamat kantor (simulasi)
+Proses Pembayaran
+Tombol "Bayar Sekarang"
+Loading state (spinner + teks "Memproses pembayaran...")
+Setelah sukses:
+Modal konfirmasi + Bukti Pembayaran / Struk (bisa dicetak dengan window.print() atau di-generate PDF pakai jsPDF via CDN)
+Simpan transaksi ke localStorage
+B. Fitur Khusus: Cicilan Biaya Kuliah / SPP
+Ini adalah fitur unggulan tugas ini:
+Input NIM (Nomor Induk Mahasiswa)
+Validasi format NIM (misal: 12 digit angka)
+Tombol "Lihat Tagihan Semester"
+Tampilan Daftar Tagihan (setelah NIM valid)
+Tabel atau card list yang menampilkan semua cicilan satu semester (minimal 6–8 item)
+Kolom: No, Deskripsi (contoh: "SPP Semester Ganjil 2025/2026 - Cicilan ke-1"), Jumlah, Status (Lunas / Belum Lunas), Checkbox
+Mahasiswa bisa memilih beberapa cicilan sekaligus untuk dibayar
+Total otomatis terhitung berdasarkan pilihan
+Input No Tagihan (Kode Tagihan):
+Menampilkan Data detail tagihan ex: 986248962486438 | tagihan UTS | Semester 20252 | Belum Lunas
+C. Pengisian Pulsa & Paket Data
+Pilihan Provider (tampil sebagai grid card dengan logo)
+Telkomsel, XL Axiata, Indosat Ooredoo, Tri (3), Smartfren, Axis
+Form
+Input nomor HP (validasi 10–13 digit, mulai dengan 08)
+Pilihan nominal pulsa: Rp10.000, Rp25.000, Rp50.000, Rp100.000, Rp200.000 (bisa custom input)
+Atau pilih Paket Data (opsional, tampilkan beberapa paket populer)
+Preview sebelum bayar
+Detail: Nomor tujuan, Provider, Nominal, Harga
+Metode pembayaran & proses sama seperti poin A.
+3.3 Fitur Pendukung Wajib (Frontend)
+4. Spesifikasi Teknis
+4.1 Teknologi yang Diperbolehkan
+Wajib:
+HTML5
+CSS3 (Flexbox, Grid, Custom Properties)
+Vanilla JavaScript (ES6+)
+Diperbolehkan (nilai tambah jika digunakan dengan benar):
+Tailwind CSS via CDN (play.tailwindcss.com)
+Bootstrap 5 via CDN
+Font Awesome / Heroicons via CDN
+qrcode.js via CDN untuk QRIS
+jsPDF via CDN untuk generate PDF struk
+Chart.js (untuk statistik pengeluaran di riwayat — nilai tambah)
+4.2 Data Simulasi (Hardcode di JavaScript)
+Mahasiswa wajib menyiapkan data dummy yang realistis:
+Minimal 5 nomor pelanggan PLN dengan tagihan berbeda
+Minimal 3 nomor PDAM dan 3 nomor Internet
+Minimal 3 NIM dengan 6–8 cicilan per semester
+Mapping prefix nomor HP ke provider untuk validasi otomatis
+Contoh struktur data di data.js:
+const billData = {  pln: { "123456789012": { name: "...", amount: 245000, ... } },  pdam: { ... },  spp: {    "202310001": [      { id: 1, desc: "Cicilan SPP 1", amount: 2500000, status: "unpaid" },      ...    ]  } };
+5. Kriteria Penilaian (Rubrik)
+Catatan Penting:
+Aplikasi tidak perlu terhubung ke database atau API nyata.
+Semua transaksi hanya simulasi (tidak ada uang sungguhan).
+Mahasiswa wajib menjelaskan di README cara menjalankan aplikasi dan daftar fitur yang diimplementasikan.
+6. Panduan Pengerjaan & Tips
+Mulai dari UI dulu — Buat layout statis HTML + CSS sebelum menambahkan JavaScript.
+Gunakan pendekatan modular — Pisahkan data, utility function, dan main logic.
+Simulasi API call — Gunakan setTimeout() untuk memberikan kesan loading (realistis 800–1500ms).
+Validasi input secara ketat — Terutama nomor HP, NIM, dan format Virtual Account.
+Test di berbagai ukuran layar — Chrome DevTools → Responsive mode.
+Simpan progress di GitHub (sangat disarankan) agar mudah di-review.
+Edge case yang harus ditangani:
+Input NIM yang tidak terdaftar
+Membayar tagihan yang sudah lunas
+Input nomor HP tidak valid
+Klik bayar tanpa memilih metode pembayaran
+Clear history transaksi
+7. Deliverables yang Harus Diserahkan
+Folder / ZIP berisi seluruh source code proyek (atau link Repo Github Open)
+README.md yang berisi:
+Nama aplikasi
+Deskripsi singkat
+Cara menjalankan (cukup buka index.html)
+Daftar fitur yang sudah diimplementasikan
+Screenshot tampilan di desktop & mobile
+Link demo (jika di-deploy ke GitHub Pages / Netlify)
+Video demo singkat (opsional, 2–5 menit) — sangat membantu Nilai
+8. Referensi & Inspirasi
+Aplikasi nyata: PLN Mobile, Tokopedia Bayar Tagihan, Dana, LinkAja, ShopeePay
+Desain modern: Gunakan warna hijau/teal untuk kesan "keuangan & kepercayaan"
+Library yang direkomendasikan (via CDN):
+Tailwind CSS
+Font Awesome 6
+qrcode.js
+jsPDF
+Selamat mengerjakan!
+Tugas ini dirancang untuk melatih kemampuan frontend secara menyeluruh sekaligus memberikan pengalaman membangun aplikasi yang berguna dan dekat dengan kehidupan nyata masyarakat Indonesia.
+
+No | Section | Deskripsi Singkat
+1 | Dashboard / Beranda | Ringkasan saldo simulasi, quick access tombol kategori layanan, promo banner
+2 | Bayar Tagihan | Pilihan kategori: Listrik (PLN), PDAM, Internet, Seminar/Event
+3 | Biaya Kuliah / SPP | Fitur khusus input NIM → tampil daftar cicilan semester
+4 | Isi Pulsa & Paket | Pengisian pulsa & paket data berbagai provider
+5 | Riwayat Transaksi | Tabel histori transaksi yang tersimpan di localStorage
+Fitur | Keterangan | Teknik yang Diharapkan
+Responsive Design | Tampil sempurna di mobile, tablet, desktop | CSS Grid + Flexbox + Media Queries atau Tailwind
+Form Validation | Real-time & on submit | JavaScript addEventListener, regex, custom error message
+Dynamic Content | Semua data tagihan & riwayat dirender via JS | innerHTML, createElement, template literals
+State Management | Simpan data transaksi & user | localStorage + JavaScript object
+Notifikasi | Sukses, error, info | Toast notification (bisa pakai library ringan atau buat sendiri)
+Loading State | Saat cek tagihan & proses bayar | Spinner / skeleton screen
+Modal / Popup | Konfirmasi & struk | Bootstrap Modal atau custom CSS modal
+Riwayat Transaksi | Tabel lengkap + filter sederhana | localStorage + render ulang tabel
+Print Struk | Bukti pembayaran bisa dicetak | window.print() + CSS print media query
+Aspek | Bobot | Kriteria
+Fungsionalitas Fitur | 35% | Semua fitur wajib berjalan dengan benar, termasuk alur khusus Biaya Kuliah & 3 metode pembayaran
+Kualitas UI/UX | 25% | Desain modern, konsisten, responsif, mudah digunakan, loading state, notifikasi
+Kualitas Kode JavaScript | 20% | Struktur rapi, tidak ada bug, validasi baik, penggunaan localStorage, komentar
+Kreativitas & Extra Features | 10% | Tema warna brand sendiri, animasi halus, dark mode, export PDF, statistik, dll
+Dokumentasi & Presentasi | 10% | README lengkap + demo di kelas

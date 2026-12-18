@@ -1,0 +1,595 @@
+{
+  "suite": "tahap1",
+  "ranAt": "2026-12-18T16:52:31.878Z",
+  "total": 117,
+  "pass": 117,
+  "fail": 0,
+  "notRun": 0,
+  "results": [
+    {
+      "status": "PASS",
+      "label": "Beranda: nav aktif",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: saldo Rp5.250.000",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: toggle saldo sembunyi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: carousel next",
+      "extra": "Bayar Biaya Kuliah Tanpa Antre"
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: panah carousel tidak menutupi konten",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: 8 layanan",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: tab PLN mengubah label",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: pulsa invalid -> error",
+      "extra": "Nomor handphone minimal 10 digit (4/10)."
+    },
+    {
+      "status": "PASS",
+      "label": "Pembayaran Cepat pulsa -> #/pulsa",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: diteruskan nomor & total Rp51.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: Telkomsel terpilih otomatis",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Nav aktif Pulsa",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pembayaran Cepat PLN -> auto cek total Rp252.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pembayaran Cepat kode UTS -> detail",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: huruf ditolak real-time",
+      "extra": "Hanya boleh berisi angka (0–9)."
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: <8 digit submit error",
+      "extra": "Minimal 8 karakter (saat ini 7)."
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: loading tampil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: PLN total Rp252.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: nama tampil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: ubah input menghapus hasil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: lunas tidak bisa dibayar",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: tidak terdaftar",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: ganti kategori reset input",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: seminar uppercase",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: seminar ditemukan",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: pdam 11223344 total Rp127.500",
+      "extra": "Rp127.500"
+    },
+    {
+      "status": "PASS",
+      "label": "Tagihan: internet 556677889900 total Rp287.500",
+      "extra": "Rp287.500"
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout: route",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout: total Rp252.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout: nav aktif Bayar Tagihan",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout: tanpa metode ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout: VA tanpa bank ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout -> Instruksi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Instruksi: bertahan setelah refresh",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Instruksi: ganti metode kembali ke checkout",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Checkout: tombol Kembali",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: NIM 11 digit ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: NIM tidak terdaftar",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: tidak ada pilihan otomatis",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: tombol lanjut nonaktif",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: progress 3 dari 8 / 37,5%",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: sisa Rp3.750.000",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: cicilan lunas disabled",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: pilih 4&5 subtotal Rp1.500.000 total Rp1.502.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: pilih semua = 5 belum lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP: batalkan pilihan",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "SPP -> checkout Rp1.502.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Kode: UTS 20252 Belum Lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Kode: UAS lunas tak bisa dibayar",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Kode: ganti mode reset hasil",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: tidak diawali 08",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: mismatch operator",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: gunakan operator terdeteksi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: preview Rp51.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: custom bukan kelipatan ditolak",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Pulsa: custom 15000 -> Rp16.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Data: paket Telkomsel Rp86.500",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Data: ganti ke XL reset paket",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Data -> checkout",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Prefix 0895 terdeteksi",
+      "extra": "check_circleNomor Tri (3) terdeteksi"
+    },
+    {
+      "status": "PASS",
+      "label": "Prefix 0881 terdeteksi",
+      "extra": "check_circleNomor Smartfren terdeteksi"
+    },
+    {
+      "status": "PASS",
+      "label": "Prefix 0831 terdeteksi",
+      "extra": "check_circleNomor AXIS terdeteksi"
+    },
+    {
+      "status": "PASS",
+      "label": "Prefix 0857 terdeteksi",
+      "extra": "check_circleNomor Indosat Ooredoo terdeteksi"
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: 10 seed (8 per halaman)",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: filter kuliah = 4",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: cari \"Rina\" = 1",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: halaman 2",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat -> struk",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: modal konfirmasi fokus",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: Escape menutup modal",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: dihapus -> empty state",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Riwayat: tidak di-seed ulang setelah refresh",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Hapus riwayat tidak membuka tagihan lunas",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Beranda: transaksi kosong",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tema tersimpan setelah refresh",
+      "extra": "dark->light"
+    },
+    {
+      "status": "PASS",
+      "label": "Reset demo: seed kembali",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal beranda @1440 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal tagihan/pln @1440 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal kuliah @1440 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal pulsa @1440 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal riwayat @1440 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal bantuan @1440 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal beranda @768 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal tagihan/pln @768 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal kuliah @768 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal pulsa @768 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal riwayat @768 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal bantuan @768 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal beranda @390 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal tagihan/pln @390 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal kuliah @390 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal pulsa @390 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal riwayat @390 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal bantuan @390 dark",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal beranda @1440 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal tagihan/pln @1440 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal kuliah @1440 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal pulsa @1440 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal riwayat @1440 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal bantuan @1440 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal beranda @768 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal tagihan/pln @768 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal kuliah @768 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal pulsa @768 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal riwayat @768 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal bantuan @768 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal beranda @390 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal tagihan/pln @390 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal kuliah @390 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal pulsa @390 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal riwayat @390 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Tanpa overflow horizontal bantuan @390 light",
+      "extra": "overflow=0"
+    },
+    {
+      "status": "PASS",
+      "label": "Mobile: nav desktop tersembunyi",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Mobile: menu terbuka",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Mobile: navigasi via menu",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Keyboard: skip link fokus pertama",
+      "extra": ""
+    },
+    {
+      "status": "PASS",
+      "label": "Tidak ada error console / request gagal",
+      "extra": ""
+    }
+  ]
+}

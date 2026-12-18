@@ -1,0 +1,17 @@
+{
+  "name": "fikripay-tests",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Pengujian E2E FikriPay (Chrome headless via puppeteer-core, membuka index.html dari file://)",
+  "scripts": {
+    "test": "node tahap1.e2e.js && node tahap2.e2e.js && node offline.e2e.js && node final-smoke.e2e.js",
+    "test:tahap1": "node tahap1.e2e.js",
+    "test:tahap2": "node tahap2.e2e.js",
+    "test:offline": "node offline.e2e.js",
+    "test:smoke": "node final-smoke.e2e.js",
+    "screenshots": "node screenshots.js tahap-2 && node screenshots-final.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
